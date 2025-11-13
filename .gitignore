@@ -1,0 +1,27 @@
+# Root .gitignore
+
+# Backend
+Backend/node_modules/
+Backend/.env
+Backend/dist/
+Backend/logs/
+
+# Frontend
+Frontend/node_modules/
+Frontend/.env
+Frontend/build/
+Frontend/.next/
+Frontend/logs/
+
+# Admin
+admin/node_modules/
+admin/.env
+admin/build/
+admin/logs/
+
+# Common patterns
+*.log
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
